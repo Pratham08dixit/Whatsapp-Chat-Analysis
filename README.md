@@ -25,7 +25,7 @@ A comprehensive data analysis tool for WhatsApp chat exports built with Streamli
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Python 3.7 or higher
+- Python 3.9 or higher
 - pip package manager
 
 ### Installation
@@ -33,7 +33,6 @@ A comprehensive data analysis tool for WhatsApp chat exports built with Streamli
 1. **Clone or download this repository**
    ```bash
    git clone <repository-url>
-   cd data_science_proj
    ```
 
 2. **Install required dependencies**
@@ -116,42 +115,3 @@ data_science_proj/
 ## 🌍 Language Support
 
 The application includes Hinglish (Hindi-English) stop words filtering for better text analysis in multilingual chats.
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## ⚠️ Privacy Notice
-
-- All analysis is performed locally on your machine
-- No chat data is stored or transmitted externally
-- Your privacy and data security are maintained
-
-## 🐛 Troubleshooting
-
-### Common Issues:
-
-**File Upload Error**: Ensure your chat export is in .txt format and properly formatted
-
-**Empty Visualizations**: Check that your chat file contains messages in the expected format (DD/MM/YYYY, HH:MM - format)
-
-**Missing Dependencies**: Run `pip install -r requirements.txt` to install all required packages
-
-## 📞 Support
-
-If you encounter any issues or have questions, please:
-1. Check the troubleshooting section above
-2. Review the chat export format requirements
-3. Open an issue in the repository
-
----
-
-**Made with ❤️ using Streamlit and Python**
